@@ -1,0 +1,14 @@
+names:
+- darkElixir
+- elixir
+- gold
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: ia_grupo_9
+  url: https://universe.roboflow.com/ia-2425-coc/ia_grupo_9/dataset/8
+  version: 8
+  workspace: ia-2425-coc
+test: C:\Users\User\Desktop\IA\IA_Grupo_9\IA_Grupo_9-8/test/images
+train: C:\Users\User\Desktop\IA\IA_Grupo_9\IA_Grupo_9-8/train/images
+val: C:\Users\User\Desktop\IA\IA_Grupo_9\IA_Grupo_9-8/valid/images
